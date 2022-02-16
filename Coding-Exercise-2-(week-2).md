@@ -3,7 +3,7 @@
 
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/coding-exercises/coding-exercise-2) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/coding-exercises/coding-exercise-2/index.html)
 - Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/coding-exercises/coding-exercise2) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/placeholder/coding-exercise2/)
-- Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/coding-exercises/coding-exercise-2) and [Webpage](https://shirley-liu32.github.io/cdv-student/projects/coding-exercise-2)
+- Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/coding-exercises/coding-exercise-2) and [Webpage](https://shirley-liu32.github.io/cdv-student/coding-exercises/coding-exercise-2)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 
