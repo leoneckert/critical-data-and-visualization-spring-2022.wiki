@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/cdv-student/blob/main/reading-responses/Reading1.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Lexie: [Response](https://github.com/LiuliuLexie/cdv-student/tree/main/Reading%20Response/Reading1)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
