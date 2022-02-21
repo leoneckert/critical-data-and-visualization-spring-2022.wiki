@@ -3,7 +3,7 @@
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/cdv-student/blob/main/reading-responses/Reading1.md)
 - Lexie: [Response](https://github.com/LiuliuLexie/cdv-student/tree/main/Reading%20Response/Reading1)
 - Jiapei: [Response](https://github.com/clarayao/cdv-student/tree/main/reading-response/Reading1-README.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Cindy: [Response](https://github.com/clcl915/cdv-student/tree/main/readings/reading-1/README.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
 
