@@ -5,7 +5,7 @@
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/coding-exercises/coding-exercise-4) and [Webpage](https://clarayao.github.io/cdv-student/coding-exercises/coding-exercise-4/)
 - Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/702025fda8b575102135b55766884d1a99a6f097/coding-exercises/coding-exercise4) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/coding-exercise4/)
 - Cindy: [Code](https://github.com/clcl915/cdv-student/tree/main/coding-exercises/coding-exercise-4_grouping) and [Webpage](https://clcl915.github.io/cdv-student/coding-exercises/coding-exercise-4_grouping/)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/coding-exercises/coding-exercise-4) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/coding-exercises/coding-exercise-4/index.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 
 
