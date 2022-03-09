@@ -4,7 +4,7 @@
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/projects/data%20zine%20WIP) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/projects/data%20zine%20WIP/middlespread.html)
 - Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/coding-exercises/data_zine_wip) and [Webpage](https://shirley-liu32.github.io/cdv-student/coding-exercises/data_zine_wip/middlespread.html)
 - Cindy: [Code](https://github.com/clcl915/cdv-student/tree/main/projects/datazine-WIP) and [Webpage](https://clcl915.github.io/cdv-student/projects/datazine-WIP/back.html)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/projects/data-zine-WIP) and [Webpage](https://clarayao.github.io/cdv-student/projects/data-zine-WIP/index.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 
 
