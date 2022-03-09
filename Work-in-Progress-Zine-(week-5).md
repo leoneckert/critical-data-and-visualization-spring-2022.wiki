@@ -2,7 +2,7 @@
 
 
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/projects/data%20zine%20WIP) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/projects/data%20zine%20WIP/middlespread.html)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/coding-exercises/data_zine_wip) and [Webpage](https://shirley-liu32.github.io/cdv-student/coding-exercises/data_zine_wip/middlespread.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
