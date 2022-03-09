@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/projects/data%20zine%20WIP) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/projects/data%20zine%20WIP/middlespread.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
