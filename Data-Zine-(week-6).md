@@ -3,7 +3,7 @@
 [how to add your work](#how-to-add-your-work)
 
 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
+- Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/projects/data-zine-cringe) and [Webpage](https://clarayao.github.io/cdv-student/projects/data-zine-cringe/) and [Slides](https://docs.google.com/presentation/d/1lxXejbAu-baF5pakKIn648Z0roGFdcielupJhy-7NmI/edit?usp=sharing) 
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
