@@ -6,8 +6,9 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 🏗 [Work in Progress Zine (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2022/wiki/Work-in-Progress-Zine-(week-5))
-- [ ] 📖 [Response to Reading 2 (week 5)](Response-to-Reading-2-(week-5))
+- [ ] 🖼 [Data Zine (week 6)](Data-Zine-(week-6))
+- [X] 🏗 [Work in Progress Zine (week 5)](https://github.com/leoneckert/critical-data-and-visualization-spring-2022/wiki/Work-in-Progress-Zine-(week-5))
+- [X] 📖 [Response to Reading 2 (week 5)](Response-to-Reading-2-(week-5))
 - [X] 👾 [Coding Exercise 4 (week 4)](Coding-Exercise-4-(week-4))
 - [X] 👾 [Coding Exercise 3 (week 3)](Coding-Exercise-3-(week-3))
 - [X] 👾 [Coding Exercise 2 (week 2)](Coding-Exercise-2-(week-2))
