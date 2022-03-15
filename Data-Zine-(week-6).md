@@ -7,7 +7,7 @@
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/projects/data%20zine) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/projects/data%20zine/) and [Slides](https://docs.google.com/presentation/d/13YFzh_n_aN1DIbCAnddkIfXQMilhS4JwkmGmw4Dj8MY/edit?usp=sharing) 
 - Cindy: [Code](https://github.com/clcl915/cdv-student/tree/main/projects/data-zine) and [Webpage](https://clcl915.github.io/cdv-student/projects/data-zine/) and [Slides](https://docs.google.com/presentation/d/1Yz2ZioSanzK_j5UBlrT0rRAuEzDo1Xkzw9hdlaqfYX8/edit?usp=sharing) 
 - Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/projects/datazine) and [Webpage](https://liuliulexie.github.io/cdv-student/projects/datazine/) and [Slides](https://docs.google.com/presentation/d/16LlfLAcphdqNlyzqCNoAKtuhqQWFX0rnibNsax0I9nA/edit#slide=id.g11a14102ab1_0_133) 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
+- Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/projects/data_zine_final) and [Webpage](https://shirley-liu32.github.io/cdv-student/projects/data-zine-final) and [Slides](https://docs.google.com/presentation/d/1MfvGBdx-Qo2ZyhP__-0GVXNPBiAs7Dpc76gHUyWdiZ0/edit?usp=sharing) 
 
 
 
