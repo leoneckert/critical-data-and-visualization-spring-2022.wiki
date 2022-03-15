@@ -4,7 +4,7 @@
 
 
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/projects/data-zine-cringe) and [Webpage](https://clarayao.github.io/cdv-student/projects/data-zine-cringe/) and [Slides](https://docs.google.com/presentation/d/1lxXejbAu-baF5pakKIn648Z0roGFdcielupJhy-7NmI/edit?usp=sharing) 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
+- Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/projects/data%20zine) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/projects/data%20zine/) and [Slides](https://docs.google.com/presentation/d/13YFzh_n_aN1DIbCAnddkIfXQMilhS4JwkmGmw4Dj8MY/edit?usp=sharing) 
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE) and [Slides](LINK-TO-SLIDES) 
