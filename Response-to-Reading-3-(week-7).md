@@ -4,7 +4,7 @@
 - Cindy: [Response](https://github.com/clcl915/cdv-student/blob/main/readings/reading-3-1/README.md)
 - Lexie: [Response](https://github.com/LiuliuLexie/cdv-student/tree/main/Reading%20Response/Reading3)
 - Jiapei: [Response](https://github.com/clarayao/cdv-student/blob/main/reading-response/reading-3.README.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Shirley: [Response](https://github.com/shirley-liu32/cdv-student/blob/main/readings/predictive_policing.md)
 
 
 #### how to add your work
