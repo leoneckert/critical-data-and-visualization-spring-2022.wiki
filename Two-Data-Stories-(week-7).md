@@ -2,7 +2,7 @@
 
 - Sophie: [Response](https://github.com/Xiao-Peng-Sophie/cdv-student/blob/main/reading-responses/FunSources.md)
 - Cindy: [Response](https://github.com/clcl915/cdv-student/blob/main/readings/reading-3-2/README.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Shirley: [Response](https://github.com/shirley-liu32/cdv-student/blob/main/readings/two_data_stories.md)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 
