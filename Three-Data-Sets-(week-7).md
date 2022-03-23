@@ -1,6 +1,6 @@
 [how to add your work](#how-to-add-your-work)
 
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Cindy: [Response](https://github.com/clcl915/cdv-student/tree/main/projects/data-story/brainstorm)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
 - YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
