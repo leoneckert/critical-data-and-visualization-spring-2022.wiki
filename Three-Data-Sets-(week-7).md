@@ -4,7 +4,7 @@
 - Jiapei: [Response](https://github.com/clarayao/cdv-student/blob/main/reading-response/3-good-datasets.md)
 - Shirley: [Response](https://github.com/shirley-liu32/cdv-student/blob/main/projects/data_story/concept/three_datasets.md)
 - Lexie: [Response](https://github.com/LiuliuLexie/cdv-student/blob/main/projects/ThreeDatasets/README.md)
-- YOUR-NAME-HERE: [Response](YOUR-LINK-HERE)
+- Sophie: [Response](https://github.com/Xiao-Peng-Sophie/cdv-student/blob/main/reading-responses/Datasets%20eda59.md)
 
 
 #### how to add your work
