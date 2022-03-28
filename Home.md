@@ -6,8 +6,9 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 🤹 [Three Data Sets (week 7)](Three-Data-Sets-(week-7))
-- [ ] 👾 [Coding Exercise 5 (week 7)](Coding-Exercise-5-(week-7))
+- [ ] 🚀 [5x20seconds: What's it all about? (week 8)](5x20seconds:-What's-it-all-about%3F-(week-8))
+- [X] 🍱 [Three Data Sets (week 7)](Three-Data-Sets-(week-7))
+- [X] 👾 [Coding Exercise 5 (week 7)](Coding-Exercise-5-(week-7))
 - [X] 🤹 [Two Data Stories (week 7)](Two-Data-Stories-(week-7))
 - [X] 📖 [Response to Reading 3 (week 7)](Response-to-Reading-3-(week-7))
 - [X] 🖼 [Data Zine (week 6)](Data-Zine-(week-6))
