@@ -6,6 +6,7 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
+- [ ] 👾 [Coding Exercise 6 (week 8)](Coding-Exercise-6-(week-8))
 - [ ] 🚀 [5x20seconds: What's it all about? (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2022/wiki/5x20seconds:-What's-it-all-about%3F-(week-8))
 - [X] 🍱 [Three Data Sets (week 7)](Three-Data-Sets-(week-7))
 - [X] 👾 [Coding Exercise 5 (week 7)](Coding-Exercise-5-(week-7))
