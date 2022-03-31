@@ -2,7 +2,7 @@
 
 
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/coding-exercises/coding-exercise-2) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/coding-exercises/coding-exercise-2/index.html)
-- Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/coding-exercises/coding-exercise2) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/placeholder/coding-exercise2/)
+- Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/coding-exercises/coding-exercise2) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/coding-exercise2/)
 - Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/coding-exercises/coding-exercise-2) and [Webpage](https://shirley-liu32.github.io/cdv-student/coding-exercises/coding-exercise-2)
 - Cindy: [Code](https://github.com/clcl915/cdv-student/tree/main/coding-exercises/coding-exercise-2_formdata) and [Webpage](https://clcl915.github.io/cdv-student/coding-exercises/coding-exercise-2_formdata/)
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/coding-exercises/coding-exercise-2) and [Webpage](https://clarayao.github.io/cdv-student/coding-exercises/coding-exercise-2/)
