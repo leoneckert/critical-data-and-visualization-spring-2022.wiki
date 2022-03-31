@@ -3,7 +3,7 @@
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/coding-exercises/coding-foundation) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/coding-exercises/coding-foundation/index.html)
 - Cindy: [Code](https://github.com/clcl915/cdv-student/tree/main/projects/coding-foundation) and [Webpage](https://clcl915.github.io/cdv-student/projects/coding-foundation/index.html)
 - Barry: [Code](https://github.com/Barrywww/cdv-student/tree/main/coding-exercises/coding-foundation) and [Webpage](https://barrywww.github.io/cdv-student/coding-exercises/coding-foundation/)
-- Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/coding-exercises/placeholder/coding-foundation) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/placeholder/coding-foundation/)
+- Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/coding-exercises/coding-foundation) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/coding-foundation/)
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/coding-exercises/coding-foundation) and [Webpage](https://clarayao.github.io/cdv-student/coding-exercises/coding-foundation/)
 - Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/projects/coding-foundation) and [Webpage](https://shirley-liu32.github.io/cdv-student/projects/coding-foundation/)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-URL-HERE) and [Webpage](YOUR-PAGES-URL-HERE)
