@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/coding-exercises/coding-exercise-6) and [Webpage](https://clarayao.github.io/cdv-student/coding-exercises/coding-exercise-6/)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
