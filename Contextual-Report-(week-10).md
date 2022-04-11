@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 
-- YOUR-NAME-HERE: [Slides](YOUR-SLIDE-LINK-HERE) and [Writing](YOUR-WRITING-LINK-HERE)
+- Lexie: [Slides](https://docs.google.com/presentation/d/19InBBoqNcQy7Nu0jNTEcQHaXaHLfkSC3gdTq_S__UHU/edit?usp=sharing) and [Writing](https://docs.google.com/document/d/1NaBpMOIlkJqVlV9OnQ7ygVCafMv-XTRudSAm-nDr6z0/edit?usp=sharing)
 - YOUR-NAME-HERE: [Slides](YOUR-SLIDE-LINK-HERE) and [Writing](YOUR-WRITING-LINK-HERE)
 - YOUR-NAME-HERE: [Slides](YOUR-SLIDE-LINK-HERE) and [Writing](YOUR-WRITING-LINK-HERE)
 - YOUR-NAME-HERE: [Slides](YOUR-SLIDE-LINK-HERE) and [Writing](YOUR-WRITING-LINK-HERE)
