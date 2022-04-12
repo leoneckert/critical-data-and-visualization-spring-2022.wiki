@@ -5,7 +5,7 @@
 - Cindy: [Slides](https://docs.google.com/presentation/d/1mosJZtOc8I68zbl5LhaLuBxbSjPvPKezUlmyynbYOaQ/edit?usp=sharing) and [Writing](https://docs.google.com/document/d/1Ske-z6ydeKfLO9H3X2YMI_s6XO9ZJLIorsI2lubdph0/edit?usp=sharing)
 - Jiapei: [Slides](https://docs.google.com/presentation/d/1AvqhUUscTKp7UIZimYgsiSf1QGeFffziWkLrc-Vm1Cw/edit#slide=id.p) and [Writing](https://docs.google.com/document/d/1LHsrZltJ3Rg-XQPj2xOYIO8gn9BcEwE-tdJGVZSR6nk/edit#)
 - Sophie: [Slides](https://docs.google.com/presentation/d/13iZVmfRJrMnlbuQxBDUO--V__c_nyBYXmRLE3MykFZ8/edit?usp=sharing) and [Writing](https://docs.google.com/document/d/1Fnu_GhOC6gYEQ0r1c3kSET8_nWBZf7crndVRfJULsqA/edit?usp=sharing)
-- YOUR-NAME-HERE: [Slides](YOUR-SLIDE-LINK-HERE) and [Writing](YOUR-WRITING-LINK-HERE)
+- Shirley: [Slides](https://docs.google.com/presentation/d/1Keej4U_VAbJ7DL521HA0w5VQwf6q3e_mu0aQnUdyH_c/edit?usp=sharing) and [Writing](https://docs.google.com/document/d/1Dc_8ujiOpyIcAFz8VpZzpb1J9hn3sI7S3OQge1wQbZA/edit?usp=sharing)
 
 
 
