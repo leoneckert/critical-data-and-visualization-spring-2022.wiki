@@ -6,9 +6,10 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 📖 [Response to Reading 4 (week 11)](Response-to-Reading-4-(week-11))
-- [ ] 👾 [Coding Exercise 7 (week 10)](Coding-Exercise-7-(week-10))
-- [ ] 🗺 [Contextual Report (week 10)](https://github.com/leoneckert/critical-data-and-visualization-spring-2022/wiki/Contextual-Report-(week-10))
+- [ ] 👾 [Coding Exercise 8 (week 11)](Coding-Exercise-8-(week-11))
+- [🙅‍♂️] 📖 [Response to Reading 4 (week 11)](Response-to-Reading-4-(week-11)) CANCELLED 
+- [X] 👾 [Coding Exercise 7 (week 10)](Coding-Exercise-7-(week-10))
+- [X] 🗺 [Contextual Report (week 10)](https://github.com/leoneckert/critical-data-and-visualization-spring-2022/wiki/Contextual-Report-(week-10))
 - [X] 👾 [Coding Exercise 6 (week 8)](Coding-Exercise-6-(week-8))
 - [X] 🚀 [5x20seconds: What's it all about? (week 8)](https://github.com/leoneckert/critical-data-and-visualization-spring-2022/wiki/5x20seconds:-What's-it-all-about%3F-(week-8))
 - [X] 🍱 [Three Data Sets (week 7)](Three-Data-Sets-(week-7))
