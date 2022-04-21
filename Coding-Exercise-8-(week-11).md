@@ -4,7 +4,7 @@
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/coding-exercises/coding-exercise-8) and [Webpage](https://clarayao.github.io/cdv-student/coding-exercises/coding-exercise-8/)
 - Sophie: [Code](https://github.com/Xiao-Peng-Sophie/cdv-student/tree/main/in-class-code/line-to-map-start) and [Webpage](https://xiao-peng-sophie.github.io/cdv-student/in-class-code/line-to-map-start/index.html)
 - Lexie: [Code](https://github.com/liuliulexie/cdv-student/tree/main/coding-exercises/coding-exercise8-maps) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/coding-exercise8-maps/) (this one has an error with the addEventListener and I tried but failed to debug it. So I made another one, I would try to improve the first one later) [Webpage2](https://liuliulexie.github.io/cdv-student/coding-exercises/coding-exercise8-maps2/)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Cindy: [Code](https://github.com/clcl915/cdv-student/tree/main/coding-exercises/coding-exercise-8_maps/maps) and [Webpage](https://clcl915.github.io/cdv-student/coding-exercises/coding-exercise-8_maps/maps/)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 
 
