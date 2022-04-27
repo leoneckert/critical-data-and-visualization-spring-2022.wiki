@@ -6,6 +6,7 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
+- [ ] 👾 [Work in Progress (structure) (week 12)](Work-in-Progress-(structure)-(week-12))
 - [ ] 👾 [Coding Exercise 8 (week 11)](Coding-Exercise-8-(week-11))
 - [X] 📖 [Response to Reading 4 (week 11)](Response-to-Reading-4-(week-11)) 🙅‍♂️ CANCELLED 🙅‍♂️
 - [X] 👾 [Coding Exercise 7 (week 10)](Coding-Exercise-7-(week-10))
