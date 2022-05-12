@@ -2,7 +2,7 @@
 
 
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/projects/data-story-0504) and [Webpage](https://clarayao.github.io/cdv-student/projects/data-story-0504/)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/projects/datastory-structure) and [Webpage](https://liuliulexie.github.io/cdv-student/projects/datastory-structure/index.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
