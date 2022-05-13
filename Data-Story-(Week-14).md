@@ -1,7 +1,7 @@
 [how to add your work](#how-to-add-your-work)
 
 
-- YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
+- Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/projects/datastory-structure) and [Webpage](https://liuliulexie.github.io/cdv-student/projects/datastory-structure/index.html)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
 - YOUR-NAME-HERE: [Code](YOUR-CODE-LINK-HERE) and [Webpage](YOUR-PAGES-LINK-HERE)
