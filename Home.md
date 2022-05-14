@@ -6,7 +6,7 @@ On each section's page, you can add links to your work.
 
 ###### Sections:
 
-- [ ] 🏗 [Data Stort(week 14)](Data-Story-(Week-14))
+- [ ] 🏗 [Data Story (week 14)](Data-Story-(Week-14))
 - [X] 🏗 [Work in Progress 1 (structure) (week 12)](Work-in-Progress-(structure)-(week-12))
 - [X] 👾 [Coding Exercise 8 (week 11)](Coding-Exercise-8-(week-11))
 - [X] 📖 [Response to Reading 4 (week 11)](Response-to-Reading-4-(week-11)) 🙅‍♂️ CANCELLED 🙅‍♂️
