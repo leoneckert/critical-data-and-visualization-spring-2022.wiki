@@ -6,7 +6,7 @@
 - Lexie: [Code](https://github.com/LiuliuLexie/cdv-student/tree/main/coding-exercises/coding-foundation) and [Webpage](https://liuliulexie.github.io/cdv-student/coding-exercises/coding-foundation/)
 - Jiapei: [Code](https://github.com/clarayao/cdv-student/tree/main/coding-exercises/coding-foundation) and [Webpage](https://clarayao.github.io/cdv-student/coding-exercises/coding-foundation/)
 - Shirley: [Code](https://github.com/shirley-liu32/cdv-student/tree/main/projects/coding-foundation) and [Webpage](https://shirley-liu32.github.io/cdv-student/projects/coding-foundation/)
-- YOUR-NAME-HERE: [Code](YOUR-CODE-URL-HERE) and [Webpage](YOUR-PAGES-URL-HERE)
+- Vivian: [Code](https://github.com/Vivian-Xie/abc-student) and [Webpage](YOUR-PAGES-URL-HERE)
 
 
 #### how to add your work
